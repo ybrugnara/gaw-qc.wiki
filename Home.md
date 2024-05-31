@@ -1,4 +1,7 @@
+<img src="https://github.com/ybrugnara/gaw-qc/blob/main/assets/Logo_Empa.png" width="200"/><img src="https://github.com/ybrugnara/gaw-qc/blob/main/assets/wmo-gaw.png" width="200"/>
+
 Welcome to the wiki of the GAW-qc dashboard!
+
 
 # Introduction
 GAW-qc is an interactive dashboard for the quality check (QC) of in-situ atmospheric composition measurements made at stations taking part in the [Global Atmosphere Watch](https://community.wmo.int/en/activity-areas/gaw) (GAW) network of the World Meteorological Organization. Even though it is mainly targeted at station operators who want to analyze recent, not yet published measurements, it allows anybody to verify the quality of already published measurements.
@@ -12,3 +15,28 @@ GAW-qc makes use of two main QC algorithms to flag anomalous data:
 Moreover, it allows the user to detect anomalous behaviors in various statistics (e.g., seasonal cycle), through visual comparisons with historical data.
 
 GAW-qc was developed at [Empa](https://www.empa.ch), where two GAW facilities ([World Calibration Centre for Surface Ozone, Carbon Monoxide, Methane and Carbon Dioxide](https://www.empa.ch/web/s503/wcc-empa); [Quality Assurance/Scientific Activity Centre Switzerland](https://www.empa.ch/web/s503/qa-sac-switzerland)) are located.
+
+
+# Requirements
+To use GAW-qc you only need a web browser (e.g., Firefox) with JavaScript enabled (this is the default setting in mainstream web browsers). For the best experience, a display resolution of at least 1600x900 is recommended. 
+
+
+# Data upload
+The most important feature of GAW-qc is the possibility to **upload recent measurements** in order to spot quality issues. To do this, first select the station, variable, and height (all three fields are required). If the measurements do not use UTC time, the correct time zone must also be selected. **Do not select the period** as this will be read from the uploaded file (it is not possible to analyze a specific sub-period of the data contained in the file). Then click on 'upload file'.
+
+<img src="https://github.com/ybrugnara/gaw-qc/blob/main/assets/input_form.jpg" width="500"/>
+
+To be correctly read, the data file must adhere to the following rules:
+* It is a comma separated values (**.csv**) file with comma or semicolon as separator, or a spreadsheet with extension **.xls** or **.xlsx**
+* It contains **hourly means** for one of the available variables and for a period of **no more than one year** (if longer, only the most recent year will be considered)
+* It is structured in two columns (time and value in this order)
+* The values are expressed in **ppbv** (CH4, CO, O3) or **ppmv** (CO2)
+* The first row is a header (this row will not be read)
+
+An example can be found [here](https://raw.githubusercontent.com/ybrugnara/gaw-qc/main/examples/Jungfraujoch_CO2_20240101-20240331.csv).
+
+The software is able to recognize most (reasonable) time formats. It is not necessary to specify the time zone as this is given in the input form. Any negative number, any character, and empty fields in the second column will be interpreted as missing values.
+
+
+# Exploring historical data
+The other mode offered by GAW-qc is the analysis of the data that were measured from 2015 onward and that were submitted to the GAW world data centers. This is useful to get familiar with the dashboard without having to prepare a data file, but also to review past measurements. In this case, a start and end date must be selected in the input form after filling in station, variable, and height. Also in this case the selection is limited to one year of data, otherwise only the most recent year will be analyzed.
