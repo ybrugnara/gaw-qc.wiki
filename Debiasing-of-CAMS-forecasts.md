@@ -6,11 +6,11 @@ As the name suggests, the product is originally released as a forecast for atmos
 The CAMS forecasts are based on the Integrated Forecasting System (IFS) of the European Centre for Medium-Range Weather Forecast (ECMWF), a state-of-the-art global numerical weather prediction system. They assimilate numerous satellite-based observations, which allow high forecast accuracy even in remote areas of the planet.
 
 ## Debiasing
-The CAMS forecasts provide 3-dimensional values of CH4, CO, and O3 that could, in principle, be used to validate the measurements. However, the forecasts are representative for grid cells covering a large area (ca. 40 x 40 km^2) and cannot be compared directly to point measurements made at a station, which are influenced by local conditions. Moreover, the forecasts are also usually affected by a systematic bias.
+The CAMS forecasts provide 3-dimensional values of CH4, CO, and O3 that could, in principle, be used directly by GAW-qc to validate the measurements. However, the forecasts are representative for grid cells covering a large area (ca. 40 x 40 km^2) and cannot be compared directly to point measurements made at a station, which are influenced by local conditions. Moreover, the forecasts are also usually affected by a systematic bias.
 
-The 'translation' from grid point to station point is referred as debiasing and is performed by a Machine Learning (ML) model ([ExtraTrees regressor](https://en.wikipedia.org/wiki/Random_forest#ExtraTrees)) trained on historical data of both CAMS forecast and station measurements.
+The 'translation' from grid point to station point is referred here as debiasing and is performed by a Machine Learning (ML) model ([ExtraTrees regressor](https://en.wikipedia.org/wiki/Random_forest#ExtraTrees)) trained on historical data of both CAMS forecast and station measurements.
 
-The following parameters are extracted from the CAMS forecasts to train the ML model:
+The following parameters are extracted from the CAMS forecasts from the year 2020 onward to train the ML model:
 
 | Variable | Level    | Resolution                                                                                                                                               |
 |--------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
