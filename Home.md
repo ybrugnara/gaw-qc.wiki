@@ -10,7 +10,7 @@ The historical measurements are provided by the [World Data Centre for Greenhous
 
 GAW-qc makes use of two main QC algorithms to flag anomalous data:
 * an outlier detection based on the [Local Outlier Factor](https://en.wikipedia.org/wiki/Local_outlier_factor) (LOF) method, which compares historical data with the analyzed period to detect anomalous sequences [[more info](https://github.com/ybrugnara/gaw-qc/wiki/Outlier-detection)]
-* a comparison with adjusted numerical forecasts by the [Copernicus Atmosphere Monitoring Service](https://ads.atmosphere.copernicus.eu/cdsapp#!/dataset/cams-global-atmospheric-composition-forecasts?tab=overview) (CAMS), which detects potential systematic biases in the measurements (currently not available for CO2) [[more info](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-of-CAMS)]
+* a comparison with adjusted numerical forecasts by the [Copernicus Atmosphere Monitoring Service](https://ads.atmosphere.copernicus.eu/cdsapp#!/dataset/cams-global-atmospheric-composition-forecasts?tab=overview) (CAMS), which detects potential systematic biases in the measurements (currently not available for CO2) [[more info](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-of-CAMS-forecasts)]
 
 Moreover, GAW-qc allows the user to detect anomalous behaviors in various statistics (e.g., seasonal cycle) through visual comparisons with historical data.
 
