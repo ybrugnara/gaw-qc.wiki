@@ -26,7 +26,7 @@ GAW-qc categorizes hourly measurements into **normal**, **anomalous**, and **ver
 
 It is important to stress that anomalous does not automatically mean wrong! The algorithm considers anomalous those measurements that do not fit well within historical data. However, the expertise of the user remains fundamental to interpret the results.
 
-In fact, there are several reasons why a measurement could be considered 'anomalous' even though its quality is good. For example:
+There are several reasons why a measurement could be considered 'anomalous' despite its good quality. For example:
 * a rare event, such as a wildfire, that is not represented in the relatively short historical data
 * a change in the instrumentation or data processing that makes the historical data not representative
 * low quality of the CAMS forecasts for certain stations and certain variables
