@@ -18,7 +18,21 @@ GAW-qc was developed at [Empa](https://www.empa.ch), where two GAW facilities ([
 
 
 ## Requirements
-To use GAW-qc you only need a web browser (e.g., Firefox) with JavaScript enabled (this is the default setting in mainstream web browsers). For the best experience, a display resolution of at least 1600x900 is recommended. 
+To use GAW-qc you only need a web browser (e.g., Firefox) with JavaScript enabled (this is the default setting in mainstream web browsers). For the best experience, a display resolution of at least 1600x900 is recommended.
+
+
+## What is an anomaly?
+GAW-qc categorizes hourly measurements into **normal**, **anomalous**, and **very anomalous**. Even though the quantitative definition of these categories can be adjusted by the user, their meaning can be easily misinterpreted.
+
+It is important to stress that anomalous does not automatically mean wrong! The algorithm considers anomalous those measurements that do not fit well within historical data. However, the expertise of the user remains fundamental to interpret the results.
+
+In fact, there are several reasons why a measurement could be considered 'anomalous' even though its quality is good. For example:
+* a rare event, such as a wildfire, that is not represented in the relatively short historical data
+* a change in the instrumentation or data processing that makes the historical data not representative
+* low quality of the CAMS forecasts for certain stations and certain variables
+* a sudden change of the long-term trend
+
+In fact, GAW-qc can be also useful to detect interesting real phenomena that might be worth a closer look.
 
 
 ## Data upload
