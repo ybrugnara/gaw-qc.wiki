@@ -9,8 +9,8 @@ GAW-qc is an interactive dashboard for the quality check (QC) of in-situ atmosph
 The historical measurements are provided by the [World Data Centre for Greenhouse Gases](https://gaw.kishou.go.jp/) (CH4, CO, CO2) and the [World Data Centre for Reactive Gases](https://www.gaw-wdcrg.org/) (O3). These data are updated irregularly (typically once per year) and do not include the latest months. This is because the measurements need to be quality-checked by the station operators before they are submitted to the data centers.
 
 GAW-qc makes use of two main QC algorithms to flag anomalous data:
-* an outlier detection based on the [Local Outlier Factor](https://en.wikipedia.org/wiki/Local_outlier_factor) (LOF) method, which compares historical data with the analyzed period to detect anomalous sequences [[more info](https://github.com/ybrugnara/gaw-qc/wiki/Local_Outlier_Factor)]
-* a comparison with adjusted numerical forecasts by the [Copernicus Atmosphere Monitoring Service](https://ads.atmosphere.copernicus.eu/cdsapp#!/dataset/cams-global-atmospheric-composition-forecasts?tab=overview) (CAMS), which detects potential systematic biases in the measurements (currently not available for CO2) [[more info](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing_of_CAMS)]
+* an outlier detection based on the [Local Outlier Factor](https://en.wikipedia.org/wiki/Local_outlier_factor) (LOF) method, which compares historical data with the analyzed period to detect anomalous sequences [[more info](https://github.com/ybrugnara/gaw-qc/wiki/Outlier-detection)]
+* a comparison with adjusted numerical forecasts by the [Copernicus Atmosphere Monitoring Service](https://ads.atmosphere.copernicus.eu/cdsapp#!/dataset/cams-global-atmospheric-composition-forecasts?tab=overview) (CAMS), which detects potential systematic biases in the measurements (currently not available for CO2) [[more info](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-of-CAMS)]
 
 Moreover, GAW-qc allows the user to detect anomalous behaviors in various statistics (e.g., seasonal cycle) through visual comparisons with historical data.
 
@@ -46,11 +46,11 @@ A start and end date must be selected in the input form after filling in station
 
 ## Plots documentation
 The following plots are provided by GAW-qc:
-* [Hourly means](https://github.com/ybrugnara/gaw-qc/wiki/Hourly_means)
-* [Monthly means](https://github.com/ybrugnara/gaw-qc/wiki/Monthly_means)
-* [Diurnal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Diurnal_cycle)
-* [Seasonal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Seasonal_cycle)
-* [Variability cycle](https://github.com/ybrugnara/gaw-qc/wiki/Variability_cycle)
+* [Hourly means](https://github.com/ybrugnara/gaw-qc/wiki/Hourly-means)
+* [Monthly means](https://github.com/ybrugnara/gaw-qc/wiki/Monthly-means)
+* [Diurnal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Diurnal-cycle)
+* [Seasonal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Seasonal-cycle)
+* [Variability cycle](https://github.com/ybrugnara/gaw-qc/wiki/Variability-cycle)
 
 
 ## Contact
