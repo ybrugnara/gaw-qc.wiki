@@ -24,7 +24,7 @@ To use GAW-qc you only need a web browser (e.g., Firefox) with JavaScript enable
 ## What is an anomaly?
 GAW-qc categorizes hourly measurements into **normal**, **anomalous**, and **very anomalous**. Even though the quantitative definition of these categories can be adjusted by the user, their meaning can be easily misinterpreted.
 
-It is important to stress that anomalous does not automatically mean wrong! The algorithm considers anomalous those measurements that do not fit well within historical data. However, the expertise of the user remains fundamental to interpret the results.
+It is important to stress that **anomalous does not automatically mean wrong**. The algorithm considers anomalous those measurements that do not fit well within historical data. However, the expertise of the user remains fundamental to interpret the results.
 
 There are several reasons why a measurement could be considered 'anomalous' despite its good quality. For example:
 * a rare event, such as a wildfire, that is not represented in the relatively short historical data
