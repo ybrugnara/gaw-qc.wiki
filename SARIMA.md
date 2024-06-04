@@ -1,4 +1,4 @@
-SARIMA stands for Seasonal AutoRegressive Integrated Moving Average. It is a classical tool in time series analysis to predict future values from historical data, in particular for time series with a seasonal cycle (in fact, it is an extension of the ARIMA model). For technical details [Wikipedia](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) is a good starting point.
+SARIMA stands for Seasonal AutoRegressive Integrated Moving Average. It is a classical tool in time series analysis to predict future values from historical data, in particular for time series with a seasonal cycle (in fact, it is an extension of the ARIMA model that takes seasonality into account). For technical details [Wikipedia](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) is a good starting point.
 
 GAW-qc uses a SARIMA model of order (1,0,0)(0,1,1,12) to predict monthly means. An additional required parameter is a function representing the trend in the data, which must be selected by the user. 
 
