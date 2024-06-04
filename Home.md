@@ -62,9 +62,9 @@ A start and end date must be selected in the input form after filling in station
 The following plots are provided by GAW-qc:
 * [Hourly means](https://github.com/ybrugnara/gaw-qc/wiki/Hourly-means)
 * [Monthly means](https://github.com/ybrugnara/gaw-qc/wiki/Monthly-means)
-* [Diurnal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Diurnal-cycle)
-* [Seasonal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Seasonal-cycle)
-* [Variability cycle](https://github.com/ybrugnara/gaw-qc/wiki/Variability-cycle)
+* [Diurnal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Other-plots)
+* [Seasonal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Other-plots)
+* [Variability cycle](https://github.com/ybrugnara/gaw-qc/wiki/Other-plots)
 
 
 ## Contact
