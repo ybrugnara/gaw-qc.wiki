@@ -1,0 +1,1 @@
+The third panel of the GAW-qc dashboard provides three plots where the diurnal, seasonal, and variability cycles of the analyzed data are compared with other years and with a multi-year average.
