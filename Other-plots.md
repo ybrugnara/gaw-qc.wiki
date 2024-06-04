@@ -1,4 +1,4 @@
-<img src="https://github.com/ybrugnara/gaw-qc/raw/main/assets/cycles_plot.jpg" width="800">
+<img src="https://github.com/ybrugnara/gaw-qc/raw/main/assets/cycles_plot.jpg" width="1200">
 
 The third panel of the GAW-qc dashboard provides three plots where the diurnal, seasonal, and variability cycles of the analyzed data are compared with other years and with a multi-year average. Like for any other plot in the dashboard, it is possible to zoom in on a specific sub-period by selecting it with the mouse (double click to zoom out). By hovering over a plot, all data for the respective column (time of the day or month) will appear. All three plots can be downloaded by clicking on the camera icon in the top right corner or by using the screenshot function (the latter produces a higher resolution image).
 
