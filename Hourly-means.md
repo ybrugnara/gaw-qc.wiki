@@ -36,6 +36,8 @@ This switch activates or deactivates the CAMS-based time series and all the deri
 ### 10. Strictness level
 This slider changes the thresholds that define whether a value is flagged or not. The least strict level (Level 3) sets the maximum historical values of the respective anomaly scores as thresholds (in other words, only anomalies that never occurred in the training data set are flagged).
 
+Which level to use depends on the station and on the user's needs. Level 3 might be a reasonable choice if there appears to be too many flags or if one wants to prioritize the largest anomalies; Level 1, on the other hand, should be chosen if a very detailed quality control is desired (in particular if detailed metadata from the station are also available). Obviously the latter comes with a potentially larger number of false alarms.
+
 ### 11. Export to CSV
 It is possible to export all the data (including the flags) to a CSV file and save it to disk. The selected strictness level will also be written to the file.
 
