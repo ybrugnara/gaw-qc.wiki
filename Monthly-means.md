@@ -33,4 +33,4 @@ This slider regulates the number of years visualized before the analyzed period,
 This switch activates or deactivates the CAMS-based time series.
 
 ### 9. Export to CSV
-It is possible to export all the data (including the flags) to a CSV file and save it to disk. The selected type of trend and number of years will also be written to the file.
+It is possible to export the data for the analyzed period (including the flags) to a CSV file and save it to disk. The selected type of trend and number of years will also be written to the file.
