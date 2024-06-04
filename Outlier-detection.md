@@ -1,7 +1,9 @@
 ## The Local Outlier Factor (LOF) method
 LOF is a popular anomaly detection algorithm that was first proposed in 2000. The basic idea is to look at the density of points to define whether a point is an outlier. The density is translated into an anomaly score, with high values representing low densities and thus outliers.
 
-![Illustration of LOF score from Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/LOF.svg/537px-LOF.svg.png)
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/LOF.svg/537px-LOF.svg.png" alt="Illustration of LOF score from Wikipedia">
+</p>
 
 In the above figure, outliers in a two-dimensional data set are marked with larger circles with numbers next to the points representing the LOF anomaly score. The [Wikipedia page](https://en.wikipedia.org/wiki/Local_outlier_factor) from which the figure was taken is a good starting point for more technical details.
 
