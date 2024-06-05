@@ -1,7 +1,7 @@
 ## What is CAMS?
 CAMS is the Copernicus Atmosphere Monitoring Service, part of the Copernicus Programme of the European Union. Within GAW-qc, the term 'CAMS' is a shortcut for the CAMS [global atmospheric composition forecasts](https://www.ecmwf.int/en/forecasts/dataset/cams-global-atmospheric-composition-forecasts), a global gridded near-realtime product with spatial resolution of approximately 40 km and temporal resolution of 1 to 3 hours (depending on the parameter).
 
-As the name suggests, the product is originally released as a forecast for atmospheric pollutants, including more than 50 chemical species and 7 different types of aerosol, as well as meteorological variables. GAW-qc uses the archive of the short-term forecasts (up to 12 hours) to verify the quality of the analyzed measurements against a physics-based model.
+As the name suggests, the product is originally released as a forecast for atmospheric pollutants, including more than 50 chemical species and 7 different types of aerosol, as well as meteorological variables. GAW-qc uses the archive of the short-term forecasts (up to 9 hours) to verify the quality of the analyzed measurements against a physics-based model.
 
 The CAMS forecasts are based on the Integrated Forecasting System (IFS) of the European Centre for Medium-Range Weather Forecast (ECMWF), a state-of-the-art global numerical weather prediction system. They assimilate numerous satellite-based observations, which allow high forecast accuracy even in remote areas of the planet.
 
