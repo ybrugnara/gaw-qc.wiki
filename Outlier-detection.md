@@ -15,6 +15,6 @@ The next step is assigning an anomaly score to each data point: this is done by 
 The Sub-LOF anomaly score is calculated for both the period to analyze and for the remaining historical data. The latter serves as a reference to calculate thresholds above which data should be flagged. In the standard configuration of GAW-qc, an anomaly score above the 99.8th percentile triggers a yellow flags, while an anomaly score exceeding the double of that threshold triggers a red flag.
 
 ### Missing values
-There is a caveat concerning missing values, in particular when missing values occurs very frequently. The anomaly score of a point can be calculated only if there are at least four valid measurements next to it (i.e. it must be part of at least one valid 5-hour sequence).
+The anomaly score of a point can be calculated only if there are at least four valid measurements next to it (i.e. it must be part of at least one valid 5-hour sequence). Therefore, in case of frequent missing values, it might not be possible to determine if certain measurements are anomalous.
 
 To partially compensate for the (rare) impossibility of calculating the anomaly score, a simple additional test was implemented that flags all values exceeding the historical highest or lowest value by half the historical range (the flag in this case will be always red).
