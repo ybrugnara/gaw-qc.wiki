@@ -38,7 +38,7 @@ In fact, GAW-qc can be also useful to detect interesting real phenomena that mig
 ## Data upload
 The most important feature of GAW-qc is the possibility to **upload recent measurements** in order to spot quality issues. To do this, you first need to prepare a suitable data file, which must adhere to the following rules:
 * It is a comma separated values (**.csv**) file with comma or semicolon as separator, or a spreadsheet with extension **.xls** or **.xlsx**
-* It contains **hourly means** for one of the available variables and for a period of **no more than one year** (if longer, only the most recent year will be considered)
+* It contains **hourly means** for one of the available variables, for a period of **no more than one year** (if longer, only the most recent year will be considered) and **not earlier than 2020**
 * It is structured in **two columns** (time and value in this order)
 * The values are expressed in **ppbv** (CH4, CO, O3) or **ppmv** (CO2)
 * The first row is a header (this row will be ignored)
