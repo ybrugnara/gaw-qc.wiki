@@ -15,3 +15,6 @@ CAMS forecasts are based on state-of-the-art global circulation models that are 
 
 ### Why CAMS-based data are not available for CO2?
 As of 2024, CAMS does not provide a public near-realtime product for CO2. Using other gases as predictors for CO2 would result in a too low accuracy of the forecast.
+
+### Will my data be accessible to QA/SAC Switzerland or other users?
+No, uploaded data are only stored on the server cache and immediately deleted at the end of the user session.
