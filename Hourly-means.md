@@ -17,7 +17,7 @@ Debiased CAMS forecasts after applying a Machine Learning model. See [here](http
 Data points where the [LOF anomaly score](https://github.com/ybrugnara/gaw-qc/wiki/Outlier-detection) exceeds the threshold that defines anomalous values. This threshold depends on historical data and is initially set at the 99.8th percentile. It can be increased or decreased by 0.2 percentiles through the strictness slider (10).
 
 ### 5. Red Flags
-Data points where the [LOF anomaly score](https://github.com/ybrugnara/gaw-qc/wiki/Outlier-detection) exceeds the threshold that defines very anomalous values. This threshold is double the threshold for yellow flags (4).
+Data points where the [LOF anomaly score](https://github.com/ybrugnara/gaw-qc/wiki/Outlier-detection) exceeds the threshold that defines very anomalous values. This threshold is twice the threshold for yellow flags (4).
 
 ### 6. Anomalous periods
 Yellow-shaded areas represent periods where measurements (1) are significantly different from CAMS + ML (3). They are based on a 50-hour running median filter applied to the series of differences. The output of the filter is equivalent to an anomaly score: a threshold is calculated from the historical data and defines when the difference is significantly different from zero (the whole 50-hour window is then flagged). In case of missing values, at least 50% of the data is required within the 50-hour window to calculate the score. Initially the threshold is set at twice the 99th percentile of the historical data and can be increased or decreased by one percentile through the strictness slider (10).
