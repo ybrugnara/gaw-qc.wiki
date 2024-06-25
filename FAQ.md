@@ -1,5 +1,5 @@
 ### Why not all GAW stations can be selected?
-Only stations that have submitted data to the world data centers after 2020 were included in the database. Stations that have submitted their data recently might not be immediately added to the database (you can speed up the process by sending a request to martin.steinbacher@empa.ch)
+Only stations that have submitted data to the world data centers after 2020 were included in the database. Stations that have submitted their data recently might not be immediately added to the database (you can speed up the process by sending a request to gaw@empa.ch)
 
 ### Why hourly data cannot be analyzed at some stations?
 A small minority of stations only provide monthly means. For those stations, plots based on hourly data will not be shown.
