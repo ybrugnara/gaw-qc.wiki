@@ -26,3 +26,5 @@ The following parameters are extracted from the CAMS forecasts from the year 202
 In addition, the day of the year, the time of the day, and a progressive time stamp are also used as predictors. Three-dimensional values (on 8 pressure levels from 1000 to 600 hPa) are interpolated linearly to hourly resolution. The 'best' grid point for a particular station is chosen among the geographically closest ones based on correlation.
 
 This procedure almost always improves the accuracy of the forecast for a specific station (exceptions are when the original forecast is already very good because local influences are negligible, for example at high altitude stations). However, the performance can vary greatly from station to station and from variable to variable.
+
+When measurements only exist in the form of monthly means, the model used to debias the CAMS forecasts is a simple linear regression with only one predictor (CH4, CO, or O3).
