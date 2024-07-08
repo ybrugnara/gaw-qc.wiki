@@ -45,7 +45,7 @@ The most important feature of GAW-qc is the possibility to **upload recent measu
 
 An example can be found [here](https://raw.githubusercontent.com/ybrugnara/gaw-qc/main/examples/Jungfraujoch_CO2_20240101-20240331.csv).
 
-The software is able to recognize most (reasonable) time formats. It is not necessary to specify the time zone as this is given in the input form. Any negative number, any character, and empty fields in the second column will be interpreted as missing values.
+The software is able to recognize most (reasonable) time formats. However, the time format must remain exactly the same throughout the file. It is not necessary to specify the time zone as this is given in the input form. Any negative number, any character, and empty fields in the second column will be interpreted as missing values.
 
 <p align="center">
 <img src="https://github.com/ybrugnara/gaw-qc/blob/main/assets/input_form.jpg" width="500">
