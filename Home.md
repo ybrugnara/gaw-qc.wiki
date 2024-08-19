@@ -18,7 +18,7 @@ GAW-qc was developed at [Empa](https://www.empa.ch), where two GAW facilities ([
 
 
 ## Requirements
-To use GAW-qc you only need a web browser (e.g., Firefox) with JavaScript enabled (this is the default setting in mainstream web browsers). For the best experience, a display resolution of at least 1600x900 is recommended.
+To use GAW-qc you only need a web browser (e.g., Firefox) with JavaScript enabled (this is the default setting in mainstream web browsers).
 
 
 ## What is an anomaly?
