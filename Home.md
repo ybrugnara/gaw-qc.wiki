@@ -55,7 +55,7 @@ Once the file is ready, select the station, variable, and height (all three fiel
 
 
 ## Exploring historical data
-The other mode offered by GAW-qc is the analysis of the data that were measured from 2020 onward and that were submitted to the GAW world data centers. This is useful to get familiar with the dashboard without having to prepare a data file, but also to review past measurements. 
+The other mode offered by GAW-qc is the analysis of the data that were measured from 2015 onward and that were submitted to the GAW world data centers. This is useful to get familiar with the dashboard without having to prepare a data file, but also to review past measurements. 
 
 A start and end date must be selected in the input form after filling in station, variable, and height. The selection is limited to one year of data, otherwise only the most recent year will be analyzed.
 
