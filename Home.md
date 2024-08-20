@@ -4,7 +4,7 @@ Welcome to the wiki of the GAW-qc dashboard!
 
 
 ## Introduction
-GAW-qc is an interactive dashboard for the quality check (QC) of in-situ atmospheric composition measurements made at stations taking part in the [Global Atmosphere Watch](https://community.wmo.int/en/activity-areas/gaw) (GAW) network of the World Meteorological Organization (the latest station inventory can be found [here](https://gawsis.meteoswiss.ch). Even though it is mainly targeted at station operators who want to analyze recent, not yet published measurements, it allows anybody to verify the quality of already published measurements.
+GAW-qc is an interactive dashboard for the quality check (QC) of in-situ atmospheric composition measurements made at stations taking part in the [Global Atmosphere Watch](https://community.wmo.int/en/activity-areas/gaw) (GAW) network of the World Meteorological Organization (the latest station inventory can be found [here](https://gawsis.meteoswiss.ch)). Even though it is mainly targeted at station operators who want to analyze recent, not yet published measurements, it allows anybody to verify the quality of already published measurements.
 
 The historical measurements are provided by the [World Data Centre for Greenhouse Gases](https://gaw.kishou.go.jp/) (CH4, CO, CO2) and the [World Data Centre for Reactive Gases](https://www.gaw-wdcrg.org/) (O3). These data are updated irregularly (typically once per year) and do not include the latest months. This is because the measurements need to be quality-checked by the station operators before they are submitted to the data centers.
 
