@@ -53,7 +53,7 @@ The software is able to recognize most (reasonable) time formats. However, the t
 
 Once the file is ready, select the station, variable, and height (all three fields are required) in the input form. If the measurements do not use UTC time, the correct time zone must also be selected. **Do not select the period** as this will be read from the uploaded file (it is not possible to analyze a specific sub-period of the data contained in the file). Then click on 'upload file'.
 
-A detailed tutorial is available [here](https://raw.githubusercontent.com/ybrugnara/gaw-qc/main/tutorial/GAW-qc_tutorial.pdf).
+A **detailed tutorial** is available [here](https://raw.githubusercontent.com/ybrugnara/gaw-qc/main/tutorial/GAW-qc_tutorial.pdf).
 
 
 ## Exploring historical data
