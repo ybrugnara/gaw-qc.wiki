@@ -74,4 +74,4 @@ The following plots are provided by GAW-qc:
 ## Contact
 For technical questions and to report bugs: yuri.brugnara@empa.ch (see also the [Frequently Asked Questions](https://github.com/ybrugnara/gaw-qc/wiki/FAQ))
 
-For questions about GAW and QA/SAC Switzerland: martin.steinbacher@empa.ch
+For questions about GAW and QA/SAC Switzerland: gaw@empa.ch
