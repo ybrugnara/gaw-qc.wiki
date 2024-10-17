@@ -14,7 +14,7 @@ Data from the 'best' grid point of the Copernicus Atmosphere Monitoring Service 
 Debiased CAMS forecasts after applying a Machine Learning model. See [here](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-CAMS-forecasts) for more info.
 
 ### 4. Yellow Flags
-Data points where the [LOF anomaly score](https://github.com/ybrugnara/gaw-qc/wiki/Outlier-detection) exceeds the threshold that defines anomalous values. This threshold depends on historical data and is initially set at the 99.8th percentile. It can be increased or decreased by 0.2 percentiles through the strictness slider (10).
+Data points where the [LOF anomaly score](https://github.com/ybrugnara/gaw-qc/wiki/Outlier-detection) exceeds the threshold that defines anomalous values. This threshold depends on historical data and is initially set at the 99.6th percentile. It can be increased or decreased by 0.3 percentiles through the strictness slider (10).
 
 ### 5. Red Flags
 Data points where the [LOF anomaly score](https://github.com/ybrugnara/gaw-qc/wiki/Outlier-detection) exceeds the threshold that defines very anomalous values. This threshold is twice the threshold for yellow flags (4).
