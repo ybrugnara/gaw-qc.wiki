@@ -17,7 +17,7 @@ Moreover, GAW-QC allows the user to detect anomalous behaviors in various statis
 GAW-QC was developed at [Empa](https://www.empa.ch), where two GAW facilities ([World Calibration Centre for Surface Ozone, Carbon Monoxide, Methane and Carbon Dioxide](https://www.empa.ch/web/s503/wcc-empa); [Quality Assurance/Scientific Activity Centre Switzerland](https://www.empa.ch/web/s503/qa-sac-switzerland)) are located.
 
 ## Access
-The current url can be found at https://www.empa.ch/gaw.
+The current URL can be found at https://www.empa.ch/gaw.
 
 ## Requirements
 To use GAW-QC you only need a web browser (e.g., Firefox) with JavaScript enabled (this is the default setting in mainstream web browsers).
@@ -72,6 +72,9 @@ The following plots are provided by GAW-QC:
 * [Seasonal cycle](https://github.com/ybrugnara/gaw-qc/wiki/Other-plots)
 * [Variability cycle](https://github.com/ybrugnara/gaw-qc/wiki/Other-plots)
 
+
+## Reference
+Brugnara, Y., Steinbacher, M., Baffelli, S., and Emmenegger, L.: Technical note: An interactive dashboard to facilitate quality control of in-situ atmospheric composition measurements, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2024-3556, 2024.
 
 ## Contact
 For technical questions and to report bugs: yuri.brugnara@empa.ch (see also the [Frequently Asked Questions](https://github.com/ybrugnara/gaw-qc/wiki/FAQ))
