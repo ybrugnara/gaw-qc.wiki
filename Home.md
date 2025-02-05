@@ -1,4 +1,4 @@
-<img src="https://github.com/ybrugnara/gaw-qc/blob/main/assets/Logo_Empa.png" width="200"/><img src="https://github.com/ybrugnara/gaw-qc/blob/main/assets/wmo-gaw.png" width="200"/>
+<img src="https://github.com/ybrugnara/gaw-qc/blob/main/src/gaw_qc/assets/logos/gaw-qc_logo.png" width="300"/>
 
 Welcome to the wiki of the GAW-QC dashboard!
 
@@ -50,7 +50,7 @@ An example can be found [here](https://raw.githubusercontent.com/ybrugnara/gaw-q
 The software is able to recognize most (reasonable) time formats. However, the time format must remain exactly the same throughout the file. It is not necessary to specify the time zone as this is given in the input form. Any negative number, any character, and empty fields in the second column will be interpreted as missing values.
 
 <p align="center">
-<img src="https://github.com/ybrugnara/gaw-qc/blob/main/assets/input_form.jpg" width="500">
+<img src="https://github.com/ybrugnara/gaw-qc/blob/main/src/gaw_qc/assets/images/input_form.jpg" width="500">
 </p>
 
 Once the file is ready, select the station, variable, and height (all three fields are required) in the input form. If the measurements do not use UTC time, the correct time zone must also be selected. **Do not select the period** as this will be read from the uploaded file (it is not possible to analyze a specific sub-period of the data contained in the file). Then click on 'upload file'.
