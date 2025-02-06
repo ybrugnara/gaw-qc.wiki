@@ -1,6 +1,6 @@
 <img src="https://github.com/ybrugnara/gaw-qc/blob/main/src/gaw_qc/assets/logos/gaw-qc_logo.png" width="300"/>
 
-Welcome to the wiki of the GAW-QC dashboard!
+Welcome to the wiki of the GAW-QC web app!
 
 
 ## Introduction
