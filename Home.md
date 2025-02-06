@@ -57,7 +57,7 @@ Once the file is ready, select the station, variable, and height (all three fiel
 
 
 ## Tutorial
-A **detailed tutorial** is available [here](https://raw.githubusercontent.com/ybrugnara/gaw-qc/main/tutorial/GAW-qc_tutorial.pdf).
+A detailed tutorial is available [here](https://raw.githubusercontent.com/ybrugnara/gaw-qc/main/tutorial/GAW-qc_tutorial.pdf).
 
 
 ## Exploring historical data
