@@ -1,6 +1,6 @@
-<img src="https://github.com/ybrugnara/gaw-qc/raw/main/assets/cycles_plot.jpg" width="1200">
+<img src="https://github.com/ybrugnara/gaw-qc/raw/main/src/gaw_qc/assets/images/cycles_plot.jpg" width="1200">
 
-The third panel of the GAW-qc dashboard provides three plots where the diurnal, seasonal, and variability cycles of the analyzed data are compared with other years and with a multi-year average. Like for any other plot in the dashboard, it is possible to zoom in on a specific sub-period by selecting it with the mouse (double click to zoom out). By hovering over a plot, all data for the respective column (time of the day or month) will appear. All three plots can be downloaded by clicking on the camera icon in the top right corner or by using the screenshot function (the latter produces a higher resolution image).
+The third panel of the GAW-QC dashboard provides three plots where the diurnal, seasonal, and variability cycles of the analyzed data are compared with other years and with a multi-year average. Like for any other plot in the dashboard, it is possible to zoom in on a specific sub-period by selecting it with the mouse (double click to zoom out). By hovering over a plot, all data for the respective column (time of the day or month) will appear. All three plots can be downloaded by clicking on the camera icon in the top right corner or by using the screenshot function (the latter produces a higher resolution image).
 
 
 ### 1. Diurnal cycle
@@ -26,4 +26,4 @@ A large difference in variability with respect to other years, especially if occ
 This slider regulates the number of years visualized (starting from the most recent one). A maximum of 7 years can be shown.
 
 ### 5. Export to CSV
-It is possible to export the data visualized in a certain plot to a CSV file and save it to disk.
+It is possible to export the data visualized in a certain plot to a CSV file and save it to disk. This function is deactivated for stations that do not allow data download without a login.
