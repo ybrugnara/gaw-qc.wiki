@@ -1,4 +1,4 @@
-<img src="https://github.com/ybrugnara/gaw-qc/raw/main/assets/monthly_plot.jpg" width="1200">
+<img src="https://github.com/ybrugnara/gaw-qc/raw/main/src/gaw_qc/assets/images/monthly_plot.jpg" width="1200">
 
 The monthly plot shows the monthly means of the analyzed data in the context of the historical data. Like for any other plot in the dashboard, it is possible to zoom in on a specific sub-period by selecting it with the mouse (double click to zoom out). By hovering over a data point, the time stamp and the value will appear. By clicking on an element of the legend it is possible to toggle the respective time series. The plot can be downloaded by clicking on the camera icon in the top right corner or by using the screenshot function (the latter produces a higher resolution image).
 
@@ -10,7 +10,7 @@ Monthly means of the uploaded/selected data plus the most recent years (by defau
 ### 2. CAMS
 Data from the 'best' grid point of the Copernicus Atmosphere Monitoring Service global atmospheric composition forecasts, before debiasing. See [here](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-CAMS-forecasts) for more info.
 
-### 3. CAMS + ML
+### 3. CAMS+
 Debiased CAMS forecasts after applying a Machine Learning model. See [here](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-CAMS-forecasts) for more info.
 
 In the example above they are in very good agreement with the measurements, except for one month (June 2023), when extreme transport of CO from North America occurred.
@@ -33,4 +33,4 @@ This slider regulates the number of years visualized before the analyzed period,
 This switch activates or deactivates the CAMS-based time series.
 
 ### 9. Export to CSV
-It is possible to export the data for the analyzed period (including the flags) to a CSV file and save it to disk. The selected type of trend and number of years will also be written to the file.
+It is possible to export the data for the analyzed period (including the flags) to a CSV file and save it to disk. The selected type of trend and number of years will also be written to the file. This function is deactivated for stations that do not allow data download without a login.
