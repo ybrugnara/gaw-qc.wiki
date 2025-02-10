@@ -1,11 +1,9 @@
 ## The Local Outlier Factor (LOF) method
 LOF is a popular anomaly detection algorithm that was first proposed in 2000. The basic idea is to look at the density of points to define whether a point is an outlier. The density is translated into an anomaly score, with high values representing low densities and thus outliers.
 
-<p align="center">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/LOF.svg/537px-LOF.svg.png" alt="Illustration of LOF score from Wikipedia">
-</p>
+In the figure below, outliers in a two-dimensional data set are marked with larger circles with numbers next to the points representing the LOF anomaly score. The [Wikipedia page](https://en.wikipedia.org/wiki/Local_outlier_factor) from which the figure was taken is a good starting point for more technical details.
 
-In the above figure, outliers in a two-dimensional data set are marked with larger circles with numbers next to the points representing the LOF anomaly score. The [Wikipedia page](https://en.wikipedia.org/wiki/Local_outlier_factor) from which the figure was taken is a good starting point for more technical details.
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/LOF.svg/537px-LOF.svg.png" alt="Illustration of LOF score from Wikipedia" width=400>
 
 ### Sub-LOF
 GAW-QC uses the time series equivalent of LOF, called Sub-LOF (in particular [this implementation](https://github.com/TimeEval/TimeEval-algorithms/tree/main/lof)). Specifically, LOF is applied to a 3-dimensional data set representing all sequences of 3 measurements within the time series. Every 3-hour sequence will receive an anomaly score, which is based on the 100 nearest neighbors in the data series. In other words, the algorithm will look for the 100 most similar sequences to the analyzed one: if all these sequences are still very distant, then the anomaly score of the analyzed sequence will be high, meaning that the sequence is an outlier.
