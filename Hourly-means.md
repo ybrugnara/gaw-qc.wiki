@@ -8,7 +8,7 @@ Note that depending on the selected variable and the quality of the data some of
 The measurements uploaded by the user, or selected in the input form. A filter is applied to the selected measurements so that hourly means based on too few measurements are discarded (when this information is available).
 
 ### 2. CAMS
-Data from the 'best' grid point of the Copernicus Atmosphere Monitoring Service global atmospheric composition forecasts. As shown in the example, these data are often biased but show often (not always!) a good correlation with the measurements. See [here](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-CAMS-forecasts) for more info.
+Data from the 'best' grid point of the Copernicus Atmosphere Monitoring Service global atmospheric composition forecasts or greenhouse gases forecasts (for CO2). As shown in the example, these data are often biased but show often (not always!) a good correlation with the measurements. See [here](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-CAMS-forecasts) for more info. Note that CAMS data are not available for N2O.
 
 ### 3. CAMS+
 Debiased CAMS forecasts after applying a Machine Learning model. See [here](https://github.com/ybrugnara/gaw-qc/wiki/Debiasing-CAMS-forecasts) for more info.
