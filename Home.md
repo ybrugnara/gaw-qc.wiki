@@ -19,7 +19,7 @@ Moreover, GAW-QC allows the user to detect anomalous behaviors in various statis
 GAW-QC was developed at [Empa](https://www.empa.ch), where two GAW facilities ([World Calibration Centre for Surface Ozone, Carbon Monoxide, Methane and Carbon Dioxide](https://www.empa.ch/web/s503/wcc-empa); [Quality Assurance/Scientific Activity Centre Switzerland](https://www.empa.ch/web/s503/qa-sac-switzerland)) are located.
 
 ## Access
-The current URL can be found at https://www.empa.ch/gaw.
+Simply visit **www.empa.ch/gaw-qc**.
 
 ## Requirements
 To use GAW-QC you only need a web browser (e.g., Firefox) with JavaScript enabled (this is the default setting in mainstream web browsers).
