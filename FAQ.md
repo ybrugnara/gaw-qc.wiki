@@ -4,8 +4,8 @@ Only stations that have submitted data to the world data centers after 2020 were
 ### Why hourly data cannot be analyzed at some stations?
 A small minority of stations only provide monthly means. For those stations, plots based on hourly data will not be shown.
 
-### Why only four gases can be analyzed?
-QA/SAC Switzerland is the GAW facility responsible for CH4, CO, CO2, and O3. At least in the first phase we decided to concentrate our (limited) resources on those gases. Depending on the success of the app other gases might be added in the future.
+### Why only five gases can be analyzed?
+QA/SAC Switzerland is the GAW facility responsible for CH4, CO, CO2, N2O, and O3. At least in the first phase we decided to concentrate our (limited) resources on those gases. Depending on the success of the app other gases might be added in the future.
 
 ### Why are data before 2015 not available?
 We chose to limit the size of the database to improve computational efficiency and also because older data are less and less representative of modern instrumentation, therefore they are less suitable as training data set.
