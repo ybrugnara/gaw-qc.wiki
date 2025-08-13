@@ -18,3 +18,6 @@ Data download for some stations is only allowed after logging in on the WDCGG we
 
 ### Will my data be accessible to QA/SAC Switzerland or other users?
 No, uploaded data are only stored on the server cache and immediately deleted at the end of the user session.
+
+### Why there are so many flagged data even in data series that are already in the World Data Centre archive?
+It is important to keep in mind that statistical outliers / anomalies are not necessarily erroneous data. In most cases, they are not. Atmospheric time series are naturally full of outliers due to their chaotic nature, and human activities add to that.
