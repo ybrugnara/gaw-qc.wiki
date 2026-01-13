@@ -78,9 +78,9 @@ The following plots are provided by GAW-QC:
 
 
 ## Reference
-Brugnara, Y., Steinbacher, M., Baffelli, S., and Emmenegger, L.: Technical note: An interactive dashboard to facilitate quality control of in-situ atmospheric composition measurements, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2024-3556, 2024.
+Brugnara Y., M. Steinbacher, S. Baffelli, L. Emmenegger, 2025, Technical note: An interactive dashboard to facilitate quality control of in-situ atmospheric composition measurements, Atmos. Chem. Phys., 25 (21), 14221-14236, https://doi.org/10.5194/acp-25-14221-2025 .
 
 ## Contact
-For technical questions and to report bugs: yuri.brugnara@empa.ch (see also the [Frequently Asked Questions](https://github.com/ybrugnara/gaw-qc/wiki/FAQ))
+For technical questions and to report bugs: martin.steinbacher@empa.ch (see also the [Frequently Asked Questions](https://github.com/ybrugnara/gaw-qc/wiki/FAQ))
 
 For questions about GAW and QA/SAC Switzerland: gaw@empa.ch
